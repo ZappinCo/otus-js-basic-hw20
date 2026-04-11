@@ -18,11 +18,6 @@ module.exports = {
     port: 3000,
   },
   module: {
-    rules: [
-      {
-        test: /\.css$/i,
-        use: ["style-loader", "css-loader"],
-      },
-    ],
+    rules: [{ test: /\.js$/, use: "babel-loader" }],
   },
 };
